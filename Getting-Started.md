@@ -137,4 +137,4 @@ elseif (gameJoinClk())
     gameJoinClk():playerLoadout()
 }
 ```
-And just like that, we have a functional game. However, it could use some improvement. You can find the full version [here](One-in-the-Crossbow-Example).
+And just like that, we have a functional game. However, it could use some improvement. You can find the full version [here](https://github.com/Cryotheus/e2_game_core/blob/master/wiki/one_in_the_crossbow.txt).
