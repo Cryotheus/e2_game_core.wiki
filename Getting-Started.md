@@ -43,7 +43,9 @@ if (first())
     gameSetTitle("One In The Crossbow")
 }
 ```
-Now players can join your game through the game browser. Players won't be able to do much, other than spectate on what's happening outside the game. So, give them weapons using `gamePlayerGiveWeapon` to let them kill each other. It is best if you give them weapons after they respawn and after they join, so you'll need to know when a player joins or respawns. To do that, you can use the provided `runOn` and `Clk` functions. To keep things simple, I'll create a `playerLoadout` UDF.
+Now players can join your game through the game browser. Players won't be able to do much, other than spectate on what's happening outside the game.
+# Making it Playable
+Lets give them weapons using `gamePlayerGiveWeapon` to let them kill each other. It is best if you give them weapons after they respawn and after they join, so you'll need to know when a player joins or respawns. To do that, you can use the provided `runOn` and `Clk` functions. To keep things simple, I'll create a `playerLoadout` UDF.
 ```
 @name One In The Crossbow
 
