@@ -1,3 +1,5 @@
+# Foreword
+This short "guide" assumes you are proficient in using Expression 2. At the bottom you can find a link to Cryotheum's version of the script.
 # Opening a Game
 First off, create an `if (first()) {}` block in your script. You'll need this to run some initial set up functions, mainly being `gameClose`, `gameOpen`, and `gameTitle`.
 ```
